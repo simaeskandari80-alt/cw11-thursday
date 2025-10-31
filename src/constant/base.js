@@ -1,0 +1,1 @@
+export const Base_Url ="https://6904b6386b8dabde4964d1b1.mockapi.io/"
